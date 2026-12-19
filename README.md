@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="./assetsbanner.jpeg" alt="İnan Canpolat Banner" width="100%" />
+<img src="./assetsbanner.jpeg" alt="İnan Canpolat" width="100%" />
 
 <br />
 
-*The Frontier of Computing Systems*
+**İnan Canpolat** · Computer Engineering
 
-**İnan Canpolat** · Computer Engineering Student
-
-Hardware-software co-design, backend engineering, network architecture, and applied AI.
+Backend systems, network topologies, and applied machine learning.
 
 <br />
 
@@ -18,58 +16,49 @@ Hardware-software co-design, backend engineering, network architecture, and appl
 
 <br />
 
-**Navigate:**
 [About](#about) ·
-[Featured Projects](#featured-projects) ·
-[Infrastructure & Tooling](#infrastructure--tooling) ·
-[Activity & Stats](#activity--stats)
+[Projects](#projects) ·
+[Stack](#stack) ·
+[Contact](#contact)
 
 </div>
 
 ---
 
-<a name="about"></a>
-## ✦ About
+## About
 
-I am a third-year **Computer Engineering** student focused on building practical software systems, enterprise network simulations, and edge-oriented computer vision pipelines. My work spans from low-level networking labs and backend APIs to machine learning ensembles and workflow automation.
-
-* **Current Focus:** Developing **ShiftOps** (shift management, field inspection & incident logging) with Java Spring Boot and C#/.NET.
-* **Research:** Investigating model compression effects on small-object detection in thermal UAV imagery (YOLOv8, VisDrone / thermal datasets) for TÜBİTAK 2209-A & SAYZEK ATP.
-* **Networking & Infra:** Virtualized flow analysis labs using MikroTik CHR, GoFlow2, Grafana, and Cisco Packet Tracer.
+Computer engineering student working on backend services, network routing and telemetry simulations, and computer vision models.
 
 ---
 
-<a name="featured-projects"></a>
 <div align="center">
-  <img src="./assetsbanner2.webp" alt="Plate II - Applied Systems & Research Labs" width="100%" />
+  <img src="./assetsbanner2.webp" alt="Applied Systems & Research Labs" width="100%" />
 </div>
 
 <br />
 
-## ✦ Featured Projects
+## Projects
 
-| Project | Domain | Tech Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| **[multi-vlan-dhcp-relay-packet-tracer](https://github.com/canpolatinan/multi-vlan-dhcp-relay-packet-tracer)** | Enterprise Networking | Cisco Packet Tracer, OSPF, EIGRP, BGP | Multi-VLAN topology featuring DHCP relay, dynamic routing, and Extended ACLs. |
-| **[Havayolu-Memnuniyeti-Tahmin-Etme](https://github.com/canpolatinan/Havayolu-Memnuniyeti-Tahmin-Etme)** | Machine Learning | Python, LightGBM, XGBoost, CatBoost | Ensemble classification model for Kaggle Playground Series S6E10 (~0.9588 CV AUC). |
-| **[ctk-auth-gateway](https://github.com/canpolatinan/ctk-auth-gateway)** | Desktop & Security | Python, CustomTkinter | Clean desktop GUI authentication gateway with modular architecture. |
-| **ShiftOps** *(In Progress)* | Backend Systems | Java, Spring Boot, C#/.NET | Shift management, field inspection, and incident logging platform. |
-| **Siber Taktik Komuta** | Web Simulation | HTML5, CSS3, Vanilla JS | Battleship simulation with parity search, stack-based targeting, and Web Audio API. |
+| Repository | Stack | Summary |
+| :--- | :--- | :--- |
+| **[multi-vlan-dhcp-relay-packet-tracer](https://github.com/canpolatinan/multi-vlan-dhcp-relay-packet-tracer)** | Cisco Packet Tracer, OSPF, EIGRP, BGP | Multi-VLAN network setup with DHCP relay, dynamic routing, and ACLs. |
+| **[Havayolu-Memnuniyeti-Tahmin-Etme](https://github.com/canpolatinan/Havayolu-Memnuniyeti-Tahmin-Etme)** | Python, LightGBM, XGBoost, CatBoost | Tabular classification ensemble for passenger satisfaction prediction. |
+| **[ctk-auth-gateway](https://github.com/canpolatinan/ctk-auth-gateway)** | Python, CustomTkinter | Desktop authentication interface with modular structure. |
+| **[ShiftOps](https://github.com/canpolatinan/ShiftOps)** | Java, Spring Boot | Field operations dashboard with shift planning, patrol logs, and incident management. |
+| **[battleship](https://github.com/canpolatinan/battleship)** | JavaScript, HTML, CSS | Web-based Battleship simulation with probability matrix and parity algorithms. |
 
 ---
 
-<a name="infrastructure--tooling"></a>
 <div align="center">
-  <img src="./assetsbanner3.webp" alt="Plate III - Computational Infrastructure & Architecture" width="100%" />
+  <img src="./assetsbanner3.webp" alt="Computational Infrastructure & Architecture" width="100%" />
 </div>
 
 <br />
 
-## ✦ Infrastructure & Tooling
+## Stack
 
 <div align="center">
 
-**Languages & Frameworks**  
 ![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=c9d1d9)
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9)
 ![C#](https://img.shields.io/badge/C%23-161b22?style=flat-square&logo=csharp&logoColor=c9d1d9)
@@ -77,33 +66,24 @@ I am a third-year **Computer Engineering** student focused on building practical
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-161b22?style=flat-square&logo=spring-boot&logoColor=c9d1d9)
 ![.NET](https://img.shields.io/badge/.NET-161b22?style=flat-square&logo=dotnet&logoColor=c9d1d9)
 ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=c9d1d9)
+![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=c9d1d9)
 
-**Data, AI & Computer Vision**  
+<br />
+
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-161b22?style=flat-square&logo=yolo&logoColor=c9d1d9)
 ![OpenCV](https://img.shields.io/badge/OpenCV-161b22?style=flat-square&logo=opencv&logoColor=c9d1d9)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-161b22?style=flat-square&logo=scikit-learn&logoColor=c9d1d9)
-![Pandas](https://img.shields.io/badge/Pandas-161b22?style=flat-square&logo=pandas&logoColor=c9d1d9)
-![NumPy](https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=c9d1d9)
-
-**Infrastructure, Networking & Automation**  
 ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=c9d1d9)
 ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=c9d1d9)
 ![Grafana](https://img.shields.io/badge/Grafana-161b22?style=flat-square&logo=grafana&logoColor=c9d1d9)
 ![Wireshark](https://img.shields.io/badge/Wireshark-161b22?style=flat-square&logo=wireshark&logoColor=c9d1d9)
-![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-161b22?style=flat-square&logo=cisco&logoColor=c9d1d9)
+![Cisco](https://img.shields.io/badge/Cisco-161b22?style=flat-square&logo=cisco&logoColor=c9d1d9)
 
 </div>
 
 ---
 
-<a name="activity--stats"></a>
-## ✦ Activity & Stats
-
-<div align="center">
-
-`Focus: Backend Systems · Network Topologies · Applied ML & Vision`
-
-<br />
+<div align="center" id="contact">
 
 `canpolatinan` · [GitHub](https://github.com/canpolatinan) · [Email](mailto:inan9898@gmail.com)
 
