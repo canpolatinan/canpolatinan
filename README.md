@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**canpolatinan/canpolatinan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assetsbanner.jpeg" alt="İnan Canpolat Banner" width="100%" />
 
-Here are some ideas to get you started:
+<br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*The Frontier of Computing Systems*
+
+**İnan Canpolat** · Computer Engineering Student
+
+Hardware-software co-design, distributed systems, network labs, and applied AI.
+
+<br />
+
+[multi-vlan-dhcp-relay-packet-tracer](https://github.com/canpolatinan/multi-vlan-dhcp-relay-packet-tracer) ·
+[Havayolu-Memnuniyeti-Tahmin-Etme](https://github.com/canpolatinan/Havayolu-Memnuniyeti-Tahmin-Etme) ·
+[ctk-auth-gateway](https://github.com/canpolatinan/ctk-auth-gateway)
+
+<br />
+
+**Sections:**
+[I. ShiftOps & Backend](#) ·
+[II. Network & Flow Labs](#) ·
+[III. Thermal UAV & Vision](#) ·
+[IV. Notes & Archive](#)
+
+<br />
+
+---
+
+</div>
