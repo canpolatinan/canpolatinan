@@ -60,7 +60,7 @@ I am a third-year **Computer Engineering** student focused on building practical
 
 <a name="infrastructure--tooling"></a>
 <div align="center">
-  <img src="./assetsbanner3.jpg" alt="Plate III - Computational Infrastructure & Architecture" width="100%" />
+  <img src="./assetsbanner3.webp" alt="Plate III - Computational Infrastructure & Architecture" width="100%" />
 </div>
 
 <br />
@@ -101,16 +101,10 @@ I am a third-year **Computer Engineering** student focused on building practical
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=canpolatinan&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=canpolatinan&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+`Focus: Backend Systems · Network Topologies · Applied ML & Vision`
 
-</div>
+<br />
 
----
-
-<div align="center">
-
-*SYSTEM SPECIFICATION // 39.9334° N, 32.8597° E · MMXXVI*  
-**Let's connect:** [Email](mailto:inan9898@gmail.com) · [GitHub](https://github.com/canpolatinan)
+`canpolatinan` · [GitHub](https://github.com/canpolatinan) · [Email](mailto:inan9898@gmail.com)
 
 </div>
